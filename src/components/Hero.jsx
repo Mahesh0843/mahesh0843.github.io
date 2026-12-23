@@ -8,7 +8,6 @@ const ROLES = [
     'Web Developer',
     'Java Developer',
     'NodeJS Developer',
-    'Android Developer',
     'AI Agent Builder',
 ];
 
