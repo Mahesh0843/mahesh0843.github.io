@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { useInView } from 'framer-motion';
 
-// Comic heading that glitches once, Spider-Verse style, when it scrolls into view.
+// Comic heading that glitches once when it scrolls into view.
 const SectionHeading = ({ children }) => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, amount: 0.8 });

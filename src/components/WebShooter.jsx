@@ -5,11 +5,11 @@ import { buildWeb } from '../lib/web';
 const LIFETIME = 1000;
 const splat = buildWeb({ cx: 0, cy: 0, r: 46, spokes: 9, rings: 3 });
 
-// Where the web leaves Spider-Man's hands, or the top corner when he is off screen.
+// Where the web leaves the mascot's raised leg, or the top corner when it is off screen.
 const webOrigin = () => {
-  const figure = document.querySelector('[data-spidey-figure]')?.getBoundingClientRect();
+  const figure = document.querySelector('[data-mascot-figure]')?.getBoundingClientRect();
   if (figure && figure.bottom > 0) {
-    return { ox: figure.left + figure.width * 0.53, oy: figure.top + figure.height * 0.46 };
+    return { ox: figure.left + figure.width * 0.13, oy: figure.top + figure.height * 0.17 };
   }
   return { ox: window.innerWidth - 24, oy: -20 };
 };
@@ -25,7 +25,7 @@ const WebShooter = () => {
 
     const onClick = (event) => {
       if (event.detail === 0) return; // keyboard activation has no pointer position
-      if (event.target.closest('input, textarea, select, label, [data-spidey]')) return;
+      if (event.target.closest('input, textarea, select, label, [data-mascot]')) return;
 
       const { clientX: x, clientY: y } = event;
       const { ox, oy } = webOrigin();

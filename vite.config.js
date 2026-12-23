@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  // Relative paths, so the site works under /mahesh.s/ and on a custom domain
+  // Relative paths, so the site works at any address, including a custom domain
   base: './',
   plugins: [
     react(),

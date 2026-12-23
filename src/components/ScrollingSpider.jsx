@@ -10,16 +10,16 @@ import {
   useTransform,
   useVelocity,
 } from 'framer-motion';
-import spiderMan from '../assets/spider.png';
+import Mascot from './Mascot';
 
 const WIDE = '(min-width: 1280px)';
 const START = 84; // clears the navbar
 const BOTTOM_GAP = 28;
-const FIGURE = { wide: 128, small: 92 };
+const FIGURE = { wide: 84, small: 66 };
 
-// Spider-Man hangs from a thread and lowers himself as you scroll. On wide screens he
-// lives in the page gutter; on smaller ones he only drops in while the page is moving,
-// so he never sits on top of the text.
+// The mascot hangs from a thread and lowers itself as you scroll. On wide screens it
+// lives in the page gutter; on smaller ones it only drops in while the page is moving,
+// so it never sits on top of the text.
 const ScrollingSpider = () => {
   const reduceMotion = useReducedMotion();
   const [wide, setWide] = useState(() => window.matchMedia(WIDE).matches);
@@ -81,19 +81,19 @@ const ScrollingSpider = () => {
 
   const figure = (
     <>
-      <span className="spidey-thread" aria-hidden="true" />
-      <img src={spiderMan} alt="" data-spidey-figure draggable="false" style={{ height }} />
+      <span className="mascot-thread" aria-hidden="true" />
+      <Mascot height={height} still={Boolean(reduceMotion)} />
     </>
   );
 
   return (
-    <motion.div className="spidey" style={reduceMotion ? undefined : { rotate }}>
+    <motion.div className="mascot" style={reduceMotion ? undefined : { rotate }}>
       <motion.div style={{ y: reduceMotion ? START : y }}>
         {wide ? (
           <button
             type="button"
-            data-spidey
-            className="spidey-figure spidey-button-top"
+            data-mascot
+            className="mascot-figure mascot-button"
             aria-label="Back to top"
             title="Back to top"
             onClick={() => window.scrollTo({ top: 0 })}
@@ -101,7 +101,7 @@ const ScrollingSpider = () => {
             {figure}
           </button>
         ) : (
-          <div className="spidey-figure" aria-hidden="true">
+          <div className="mascot-figure" aria-hidden="true">
             {figure}
           </div>
         )}

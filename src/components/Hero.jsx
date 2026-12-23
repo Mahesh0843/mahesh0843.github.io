@@ -54,7 +54,7 @@ const Hero = () => {
                     <blockquote className="text-lg text-spider-pink font-comic font-bold border-l-4 border-spider-cyan pl-4 my-6 text-left">
                         &ldquo;People don&rsquo;t care about what you say, they care about what you build.&rdquo;
                     </blockquote>
-                    <a href="#projects" className="spidey-button">
+                    <a href="#projects" className="hero-button">
                         View My Work
                     </a>
                 </div>

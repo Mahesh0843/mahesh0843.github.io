@@ -24,7 +24,7 @@ body {
 }
 
 /* Component styles */
-.spidey-button {
+.hero-button {
   display: inline-block;
   background-color: rgb(220, 38, 38);
   color: white;
@@ -35,7 +35,7 @@ body {
   box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
 }
 
-.spidey-button:hover {
+.hero-button:hover {
   background-color: rgb(185, 28, 28);
   transform: scale(1.05);
   box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
@@ -55,8 +55,8 @@ body {
   outline-offset: 3px;
 }
 
-/* Hanging Spider-Man (ScrollingSpider) */
-.spidey {
+/* Hanging mascot (ScrollingSpider, Mascot) */
+.mascot {
   position: fixed;
   top: 0;
   right: 6px;
@@ -65,36 +65,64 @@ body {
   transform-origin: 50% 0;
 }
 
-.spidey-figure {
+.mascot-figure {
   position: relative;
   display: block;
   transform-origin: 50% -200px;
-  animation: spidey-sway 4.5s ease-in-out infinite;
+  animation: mascot-sway 4.5s ease-in-out infinite;
 }
 
-.spidey-figure img {
+.mascot-figure svg {
   width: auto;
   max-width: none;
+  overflow: visible;
   filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.6));
 }
 
-.spidey-button-top {
+.mascot-button {
   pointer-events: auto;
   cursor: pointer;
 }
 
-.spidey-thread {
+.mascot-thread {
   position: absolute;
   bottom: 98%;
-  left: 49.8%;
+  left: calc(50% - 0.75px);
   width: 1.5px;
   height: 120vh;
   background: rgb(255 255 255 / 0.65);
 }
 
-@keyframes spidey-sway {
+@keyframes mascot-sway {
   0%, 100% { transform: rotate(-1.6deg); }
   50% { transform: rotate(1.6deg); }
+}
+
+.mascot-leg {
+  transform-box: view-box;
+  transform-origin: 48px 74px;
+  animation: mascot-leg 2.8s ease-in-out infinite;
+}
+
+.mascot-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mascot-blink 5s infinite;
+}
+
+.mascot-pupil {
+  transform: translate(var(--look-x, -2px), var(--look-y, 1px));
+  transition: transform 120ms ease-out;
+}
+
+@keyframes mascot-leg {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(4deg); }
+}
+
+@keyframes mascot-blink {
+  0%, 94%, 100% { transform: scaleY(1); }
+  97% { transform: scaleY(0.08); }
 }
 
 /* Webs */
@@ -260,7 +288,9 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .spidey-figure,
+  .mascot-figure,
+  .mascot-leg,
+  .mascot-eye,
   .is-glitching::before,
   .is-glitching::after,
   .spider-sense path,
