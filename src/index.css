@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bangers: "Bangers", "Impact", cursive;
+  --font-comic: "Comic Neue", "Comic Sans MS", cursive;
+  --color-spider-pink: #ff006e;
+  --color-spider-purple: #8338ec;
+  --color-spider-cyan: #3a86ff;
+}
+
+/* Base styles */
+html {
+  background-color: black;
+  color-scheme: dark;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-padding-top: 4rem;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+/* Component styles */
+.spidey-button {
+  display: inline-block;
+  background-color: rgb(220, 38, 38);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transform: translateZ(0);
+  transition: all 300ms;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.spidey-button:hover {
+  background-color: rgb(185, 28, 28);
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
+}
+
+.web-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M54.627 0l.83.828-1.415 1.415L51.8 0h2.827zM5.373 0l-.83.828L5.96 2.243 8.2 0H5.374zM48.97 0l3.657 3.657-1.414 1.414L46.143 0h2.828zM11.03 0L7.372 3.657 8.787 5.07 13.857 0H11.03zm32.284 0L49.8 6.485 48.384 7.9l-7.9-7.9h2.83zM16.686 0L10.2 6.485 11.616 7.9l7.9-7.9h-2.83zm20.97 0l9.315 9.314-1.414 1.414L34.828 0h2.83zM22.344 0L13.03 9.314l1.414 1.414L25.172 0h-2.83zM32 0l12.142 12.142-1.414 1.414L30 .828 17.272 13.556l-1.414-1.414L28 0h4zM.284 0l28 28-1.414 1.414L0 2.544V0h.284zM0 5.373l25.456 25.455-1.414 1.415L0 8.2V5.374zm0 5.656l22.627 22.627-1.414 1.414L0 13.86v-2.83zm0 5.656l19.8 19.8-1.415 1.413L0 19.514v-2.83zm0 5.657l16.97 16.97-1.414 1.415L0 25.172v-2.83zM0 28l14.142 14.142-1.414 1.414L0 30.828V28zm0 5.657L11.314 44.97 9.9 46.386l-9.9-9.9v-2.828zm0 5.657L8.485 47.8 7.07 49.212 0 42.143v-2.83zm0 5.657l5.657 5.657-1.414 1.415L0 47.8v-2.83zm0 5.657l2.828 2.83-1.414 1.413L0 53.456v-2.83zM54.627 60L30 35.373 5.373 60H8.2L30 38.2 51.8 60h2.827zm-5.656 0L30 41.03 11.03 60h2.828L30 43.858 46.142 60h2.83zm-5.656 0L30 46.686 16.686 60h2.83L30 49.515 40.485 60h2.83zm-5.657 0L30 52.343 22.344 60h2.83L30 55.172 34.828 60h2.83zM32 60l-2-2-2 2h4zM59.716 0l-28 28 1.414 1.414L60 2.544V0h-.284zM60 5.373L34.544 30.828l1.414 1.415L60 8.2V5.374zm0 5.656L37.373 33.656l1.414 1.414L60 13.86v-2.83zm0 5.656l-19.8 19.8 1.415 1.413L60 19.514v-2.83zm0 5.657l-16.97 16.97 1.414 1.415L60 25.172v-2.83zM60 28L45.858 42.142l1.414 1.414L60 30.828V28zm0 5.657L48.686 44.97l1.415 1.415 9.9-9.9v-2.828zm0 5.657L51.515 47.8l1.414 1.413 7.07-7.07v-2.83zm0 5.657l-5.657 5.657 1.414 1.415L60 47.8v-2.83zm0 5.657l-2.828 2.83 1.414 1.413L60 53.456v-2.83zM39.9 16.385l1.414-1.414L30 3.658 18.686 14.97l1.415 1.415 9.9-9.9 9.9 9.9zm-2.83 2.828l1.415-1.414L30 9.313 21.515 17.8l1.414 1.413L30 11.8l7.07 7.414v-.002zm-2.827 2.83l1.414-1.416L30 14.97l-5.657 5.657 1.414 1.415L30 17.8l4.243 4.242zm-2.83 2.827l1.415-1.414L30 20.626l-2.828 2.83 1.414 1.414L30 23.456l1.414 1.414zM56.87 59.414L58.284 58 30 29.716 1.716 58l1.414 1.414L30 32.544l26.87 26.87z' fill='%23FF0000' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+/* Utility styles */
+.text-shadow-red {
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+:where(a, button):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+/* Hanging Spider-Man (ScrollingSpider) */
+.spidey {
+  position: fixed;
+  top: 0;
+  right: 6px;
+  z-index: 40;
+  pointer-events: none;
+  transform-origin: 50% 0;
+}
+
+.spidey-figure {
+  position: relative;
+  display: block;
+  transform-origin: 50% -200px;
+  animation: spidey-sway 4.5s ease-in-out infinite;
+}
+
+.spidey-figure img {
+  width: auto;
+  max-width: none;
+  filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.6));
+}
+
+.spidey-button-top {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.spidey-thread {
+  position: absolute;
+  bottom: 98%;
+  left: 49.8%;
+  width: 1.5px;
+  height: 120vh;
+  background: rgb(255 255 255 / 0.65);
+}
+
+@keyframes spidey-sway {
+  0%, 100% { transform: rotate(-1.6deg); }
+  50% { transform: rotate(1.6deg); }
+}
+
+/* Webs */
+.web-shooter {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 60;
+  pointer-events: none;
+  overflow: visible;
+  fill: none;
+  stroke: white;
+  stroke-linecap: round;
+}
+
+.corner-web {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: clamp(200px, 34vw, 440px);
+  fill: none;
+  stroke: rgb(255 255 255 / 0.28);
+  stroke-width: 1.2;
+}
+
+/* Project cards */
+.project-card {
+  position: relative;
+  overflow: hidden;
+  background: #140507;
+  border: 2px solid rgb(220 38 38 / 0.45);
+  border-radius: 6px;
+  transition: border-color 300ms;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  border-color: rgb(239 68 68);
+}
+
+.halftone {
+  background-color: #7f1018;
+  background-image:
+    linear-gradient(to bottom, transparent 20%, #140507),
+    radial-gradient(circle, #dc2626 38%, transparent 42%);
+  background-size: 100% 100%, 9px 9px;
+}
+
+.card-web {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 150px;
+  pointer-events: none;
+  fill: none;
+  stroke: rgb(255 255 255 / 0.6);
+  stroke-width: 1.3;
+}
+
+.card-web path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  transition: stroke-dashoffset 350ms ease-out, opacity 100ms;
+}
+
+.project-card:hover .card-web path,
+.project-card:focus-within .card-web path {
+  stroke-dashoffset: 0;
+  opacity: 1;
+}
+
+/* No hover on touch screens, so the web is always there */
+@media (hover: none) {
+  .card-web path {
+    stroke-dashoffset: 0;
+    opacity: 0.6;
+  }
+}
+
+/* Headings */
+.glitch-heading {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto 3rem;
+  font-family: var(--font-bangers);
+  font-size: clamp(2.75rem, 6vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: 0.03em;
+  text-align: center;
+  color: rgb(239 68 68);
+}
+
+.glitch-heading::before,
+.glitch-heading::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.glitch-heading::before { color: var(--color-spider-cyan); }
+.glitch-heading::after { color: var(--color-spider-pink); }
+
+.is-glitching::before { animation: glitch-slice 700ms steps(1) both; }
+.is-glitching::after { animation: glitch-slice 700ms steps(1) 60ms reverse both; }
+
+@keyframes glitch-slice {
+  0%, 100% { opacity: 0; transform: none; clip-path: none; }
+  12% { opacity: 1; transform: translate(-7px, 2px); clip-path: inset(0 0 62% 0); }
+  28% { opacity: 1; transform: translate(6px, -2px); clip-path: inset(48% 0 18% 0); }
+  44% { opacity: 1; transform: translate(-5px, 1px); clip-path: inset(74% 0 0 0); }
+  60% { opacity: 1; transform: translate(8px, 0); clip-path: inset(22% 0 50% 0); }
+  80% { opacity: 1; transform: translate(-3px, 0); clip-path: none; }
+}
+
+/* Spider-sense around the portrait */
+.hero-portrait {
+  position: relative;
+}
+
+.spider-sense {
+  position: absolute;
+  inset: -22%;
+  width: 144%;
+  max-width: none;
+  overflow: visible;
+  pointer-events: none;
+  fill: none;
+  stroke: white;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+.spider-sense path {
+  opacity: 0;
+  stroke-dasharray: 1;
+  /* waits for the portrait to finish fading in */
+  animation: spider-sense 450ms ease-in-out calc(1000ms + var(--stagger)) 3 both;
+}
+
+.hero-portrait:hover .spider-sense path {
+  animation: spider-sense-hover 450ms ease-in-out var(--stagger) infinite both;
+}
+
+@keyframes spider-sense {
+  0% { opacity: 0; stroke-dashoffset: 1; }
+  50% { opacity: 1; stroke-dashoffset: 0; }
+  100% { opacity: 0; stroke-dashoffset: -1; }
+}
+
+@keyframes spider-sense-hover {
+  0% { opacity: 0; stroke-dashoffset: 1; }
+  50% { opacity: 1; stroke-dashoffset: 0; }
+  100% { opacity: 0; stroke-dashoffset: -1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spidey-figure,
+  .is-glitching::before,
+  .is-glitching::after,
+  .spider-sense path,
+  .hero-portrait:hover .spider-sense path {
+    animation: none;
+  }
+
+  .card-web path { transition: none; }
+}
