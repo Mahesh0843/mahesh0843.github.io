@@ -27,7 +27,7 @@ const About = () => {
                             </p>
 
                             <p className="hover:text-red-400 transition-colors duration-300">
-                                I&rsquo;ve solved over 400 problems on LeetCode and keep up regular DSA practice. I&rsquo;m now looking for a software development role where I can build things people use every day.
+                                I keep up regular DSA practice, and I&rsquo;m now looking for a software development role where I can build things people use every day.
                             </p>
                         </div>
                     </div>
