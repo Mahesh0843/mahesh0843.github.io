@@ -20,9 +20,9 @@ const Contact = () => {
 
     emailjs.send(
       'service_w7wwo02',
-      'template_iwgemj8',
+      'template_otfnxvf',
       templateParams,
-      'bfIBksUiJrE4_Ax-P'
+      'dTojdls8fJpEw5cw2'
     )
       .then(() => {
         setSubmitStatus({ message: 'Message sent successfully!', isError: false });
