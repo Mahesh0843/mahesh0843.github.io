@@ -19,7 +19,7 @@ const Contact = () => {
     };
 
     emailjs.send(
-      'service_gg7e9g7',
+      'service_w7wwo02',
       'template_iwgemj8',
       templateParams,
       'bfIBksUiJrE4_Ax-P'
