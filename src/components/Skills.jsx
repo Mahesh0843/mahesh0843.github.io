@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { FaJava } from "react-icons/fa";
-import { SiExpo, SiFastapi, SiJetpackcompose, SiSpringboot, SiStreamlit } from "react-icons/si";
+import { SiFastapi, SiSpringboot, SiStreamlit } from "react-icons/si";
 import {
     IconBrandJavascript,
     IconBrandPython,
@@ -15,7 +15,6 @@ import {
     IconCode,
     IconBrandKotlin,
     IconBrandReact,
-    IconBrandReactNative,
     IconBrandTypescript,
     IconFileSearch,
     IconSparkles,
@@ -51,14 +50,6 @@ const Skills = () => {
                 { name: "CSS", icon: <IconBrandCss3 className="w-8 h-8 shrink-0 text-red-500" /> },
                 { name: "React", icon: <IconBrandReact className="w-8 h-8 shrink-0 text-red-500" /> },
                 { name: "JSP & Servlets", icon: <IconCode className="w-8 h-8 shrink-0 text-red-500" /> },
-            ]
-        },
-        {
-            title: "Mobile",
-            skills: [
-                { name: "Jetpack Compose", icon: <SiJetpackcompose className="w-8 h-8 shrink-0 text-red-500" /> },
-                { name: "React Native", icon: <IconBrandReactNative className="w-8 h-8 shrink-0 text-red-500" /> },
-                { name: "Expo", icon: <SiExpo className="w-8 h-8 shrink-0 text-red-500" /> },
             ]
         },
         {
