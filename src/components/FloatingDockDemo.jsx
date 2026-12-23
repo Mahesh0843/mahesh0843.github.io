@@ -33,7 +33,7 @@ const FloatingDockDemo = () => {
     {
       title: "LinkedIn",
       icon: <IconBrandLinkedin className="h-full w-full" />,
-      href: "https://www.linkedin.com/in/mahesh-chandra-singuluri-27349a25a/",
+      href: "https://www.linkedin.com/in/mahesh-singuluri/",
     },
     {
       title: "Contact",
